@@ -4,4 +4,5 @@
 
 - 🔭 Currently working on **PyrTransit**
 
----
+- Modrinth: https://modrinth.com/user/Gomania
+- PyrTransit: https://gomania6.github.io/pyrtransit/
