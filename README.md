@@ -6,3 +6,4 @@
 
 - Modrinth: https://modrinth.com/user/Gomania
 - PyrTransit: https://gomania6.github.io/pyrtransit/
+- KeepClip: https://github.com/Kamilr210/KeepClip
